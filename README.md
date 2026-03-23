@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Zheng Kai
 
-<!--
-**halaaaa11/halaaaa11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering undergraduate at Southeast University.
 
-Here are some ideas to get you started:
+## About Me
+- Interested in HPC, parallel computing, system optimization and AI engineering
+- Learning Java, Python and C/C++
+- Familiar with Linux, Git and Docker in project practice
+- Participated in mmWave radar speech sensing research and software development projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Data analysis and Python-based data processing
+- AI assistant / LLM-related engineering practice
+- Backend development and system implementation
+
+## Projects
+- Forest Whisper: a sleep music player system built with ArkTS
+- Research on mmWave radar-based speech sensing and signal processing
+
+## Awards
+- ASC World University Supercomputing Competition, International Second Prize
+- Asia and Pacific Mathematical Contest in Modeling, Third Prize
+
+## Contact
+- Email:2282967971@qq.com
